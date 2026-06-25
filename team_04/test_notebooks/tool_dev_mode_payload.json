@@ -1,0 +1,1801 @@
+{
+  "success": true,
+  "data": {
+    "geometry_id": "generate_building_boundary_421b2c273a4b",
+    "shape_type": "U",
+    "boundary": [
+      [
+        34.63646,
+        39.841369,
+        0.0
+      ],
+      [
+        52.63646,
+        39.841266,
+        0.0
+      ],
+      [
+        57.95646,
+        39.841236,
+        0.0
+      ],
+      [
+        75.95646,
+        39.841133,
+        0.0
+      ],
+      [
+        75.956358,
+        21.841133,
+        0.0
+      ],
+      [
+        75.956333,
+        17.501133,
+        0.0
+      ],
+      [
+        57.956333,
+        17.501236,
+        0.0
+      ],
+      [
+        57.956358,
+        21.841236,
+        0.0
+      ],
+      [
+        52.636358,
+        21.841266,
+        0.0
+      ],
+      [
+        52.636333,
+        17.501266,
+        0.0
+      ],
+      [
+        34.636333,
+        17.501369,
+        0.0
+      ],
+      [
+        34.636358,
+        21.841369,
+        0.0
+      ],
+      [
+        34.63646,
+        39.841369,
+        0.0
+      ]
+    ],
+    "boundary_area_sqm": 900.0,
+    "perimeter_m": 136.0,
+    "centroid": [
+      55.296398,
+      28.902139,
+      0.0
+    ],
+    "bounding_box": {
+      "min": [
+        34.636333,
+        17.501133,
+        0.0
+      ],
+      "max": [
+        75.95646,
+        39.841369,
+        0.0
+      ]
+    },
+    "wings": [
+      {
+        "wing_index": 0,
+        "role": "base",
+        "area_sqm": 743.76,
+        "centroid": [
+          55.296409,
+          30.841251,
+          0.0
+        ],
+        "boundary": [
+          [
+            34.63646,
+            39.841369,
+            0.0
+          ],
+          [
+            34.636358,
+            21.841369,
+            0.0
+          ],
+          [
+            75.956358,
+            21.841133,
+            0.0
+          ],
+          [
+            75.95646,
+            39.841133,
+            0.0
+          ],
+          [
+            34.63646,
+            39.841369,
+            0.0
+          ]
+        ],
+        "nominal_width_m": 18.0,
+        "nominal_length_m": 41.32,
+        "editable_parameters": [
+          "width",
+          "length",
+          "edge_rotation",
+          "extension"
+        ]
+      },
+      {
+        "wing_index": 1,
+        "role": "left_wing",
+        "area_sqm": 402.12,
+        "centroid": [
+          66.956397,
+          28.671185,
+          0.0
+        ],
+        "boundary": [
+          [
+            57.95646,
+            39.841236,
+            0.0
+          ],
+          [
+            57.956333,
+            17.501236,
+            0.0
+          ],
+          [
+            75.956333,
+            17.501133,
+            0.0
+          ],
+          [
+            75.95646,
+            39.841133,
+            0.0
+          ],
+          [
+            57.95646,
+            39.841236,
+            0.0
+          ]
+        ],
+        "nominal_width_m": 18.0,
+        "nominal_length_m": 22.34,
+        "editable_parameters": [
+          "width",
+          "length",
+          "edge_rotation",
+          "extension"
+        ]
+      },
+      {
+        "wing_index": 2,
+        "role": "right_wing",
+        "area_sqm": 402.12,
+        "centroid": [
+          43.636397,
+          28.671317,
+          0.0
+        ],
+        "boundary": [
+          [
+            34.63646,
+            39.841369,
+            0.0
+          ],
+          [
+            34.636333,
+            17.501369,
+            0.0
+          ],
+          [
+            52.636333,
+            17.501266,
+            0.0
+          ],
+          [
+            52.63646,
+            39.841266,
+            0.0
+          ],
+          [
+            34.63646,
+            39.841369,
+            0.0
+          ]
+        ],
+        "nominal_width_m": 18.0,
+        "nominal_length_m": 22.34,
+        "editable_parameters": [
+          "width",
+          "length",
+          "edge_rotation",
+          "extension"
+        ]
+      }
+    ],
+    "building_graph": {
+      "backend": "topologicpy",
+      "node_count": 3,
+      "edge_count": 2,
+      "edges": [
+        {
+          "from_wing_index": 0,
+          "to_wing_index": 1,
+          "relationship": "connected"
+        },
+        {
+          "from_wing_index": 0,
+          "to_wing_index": 2,
+          "relationship": "connected"
+        }
+      ],
+      "adjacency_list": [
+        [
+          1,
+          2
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "centerline_graph": {
+        "node_count": 4,
+        "edge_count": 3,
+        "nodes": [
+          {
+            "node_index": 0,
+            "kind": "joint",
+            "point": [
+              43.636409,
+              30.841317,
+              0.0
+            ],
+            "connected_wings": [
+              0,
+              2
+            ]
+          },
+          {
+            "node_index": 1,
+            "kind": "joint",
+            "point": [
+              66.956409,
+              30.841185,
+              0.0
+            ],
+            "connected_wings": [
+              0,
+              1
+            ]
+          },
+          {
+            "node_index": 2,
+            "kind": "endpoint",
+            "point": [
+              66.956333,
+              17.501185,
+              0.0
+            ],
+            "connected_wings": [
+              1
+            ]
+          },
+          {
+            "node_index": 3,
+            "kind": "endpoint",
+            "point": [
+              43.636333,
+              17.501317,
+              0.0
+            ],
+            "connected_wings": [
+              2
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "edge_index": 0,
+            "wing_index": 0,
+            "role": "base",
+            "from_node_index": 0,
+            "to_node_index": 1,
+            "centerline": [
+              [
+                43.636409,
+                30.841317,
+                0.0
+              ],
+              [
+                66.956409,
+                30.841185,
+                0.0
+              ]
+            ],
+            "length_m": 23.32,
+            "nominal_width_m": 18.0,
+            "estimated_area_sqm": 743.76
+          },
+          {
+            "edge_index": 1,
+            "wing_index": 1,
+            "role": "left_wing",
+            "from_node_index": 1,
+            "to_node_index": 2,
+            "centerline": [
+              [
+                66.956409,
+                30.841185,
+                0.0
+              ],
+              [
+                66.956333,
+                17.501185,
+                0.0
+              ]
+            ],
+            "length_m": 13.34,
+            "nominal_width_m": 18.0,
+            "estimated_area_sqm": 402.12
+          },
+          {
+            "edge_index": 2,
+            "wing_index": 2,
+            "role": "right_wing",
+            "from_node_index": 3,
+            "to_node_index": 0,
+            "centerline": [
+              [
+                43.636333,
+                17.501317,
+                0.0
+              ],
+              [
+                43.636409,
+                30.841317,
+                0.0
+              ]
+            ],
+            "length_m": 13.34,
+            "nominal_width_m": 18.0,
+            "estimated_area_sqm": 402.12
+          }
+        ],
+        "adjacency_list": [
+          [
+            1,
+            3
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    "topologic_shape": {
+      "backend": "topologicpy",
+      "face_geometry": {
+        "vertices": [
+          [
+            34.63646,
+            39.841369,
+            0.0
+          ],
+          [
+            52.63646,
+            39.841266,
+            0.0
+          ],
+          [
+            57.95646,
+            39.841236,
+            0.0
+          ],
+          [
+            75.95646,
+            39.841133,
+            0.0
+          ],
+          [
+            75.956358,
+            21.841133,
+            0.0
+          ],
+          [
+            75.956333,
+            17.501133,
+            0.0
+          ],
+          [
+            57.956333,
+            17.501236,
+            0.0
+          ],
+          [
+            57.956358,
+            21.841236,
+            0.0
+          ],
+          [
+            52.636358,
+            21.841266,
+            0.0
+          ],
+          [
+            52.636333,
+            17.501266,
+            0.0
+          ],
+          [
+            34.636333,
+            17.501369,
+            0.0
+          ],
+          [
+            34.636358,
+            21.841369,
+            0.0
+          ]
+        ],
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "faces": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        ],
+        "vertex_dicts": [
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {},
+          {}
+        ],
+        "edge_dicts": [],
+        "face_dicts": []
+      },
+      "wing_face_geometries": [
+        {
+          "vertices": [
+            [
+              34.63646,
+              39.841369,
+              0.0
+            ],
+            [
+              34.636358,
+              21.841369,
+              0.0
+            ],
+            [
+              75.956358,
+              21.841133,
+              0.0
+            ],
+            [
+              75.95646,
+              39.841133,
+              0.0
+            ]
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "faces": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "vertex_dicts": [
+            {},
+            {},
+            {},
+            {}
+          ],
+          "edge_dicts": [],
+          "face_dicts": []
+        },
+        {
+          "vertices": [
+            [
+              57.95646,
+              39.841236,
+              0.0
+            ],
+            [
+              57.956333,
+              17.501236,
+              0.0
+            ],
+            [
+              75.956333,
+              17.501133,
+              0.0
+            ],
+            [
+              75.95646,
+              39.841133,
+              0.0
+            ]
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "faces": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "vertex_dicts": [
+            {},
+            {},
+            {},
+            {}
+          ],
+          "edge_dicts": [],
+          "face_dicts": []
+        },
+        {
+          "vertices": [
+            [
+              34.63646,
+              39.841369,
+              0.0
+            ],
+            [
+              34.636333,
+              17.501369,
+              0.0
+            ],
+            [
+              52.636333,
+              17.501266,
+              0.0
+            ],
+            [
+              52.63646,
+              39.841266,
+              0.0
+            ]
+          ],
+          "edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "faces": [
+            [
+              0,
+              1,
+              2,
+              3
+            ]
+          ],
+          "vertex_dicts": [
+            {},
+            {},
+            {},
+            {}
+          ],
+          "edge_dicts": [],
+          "face_dicts": []
+        }
+      ]
+    },
+    "site_fit_summary": {
+      "outside_area_sqm": 0.0,
+      "clearance_m": 17.382549,
+      "fits_within_site_boundary": true,
+      "clearance_target_m": 2.0
+    },
+    "placement_optimization": {
+      "optimized": true,
+      "centroid_xy": [
+        55.296398,
+        28.902139
+      ],
+      "rotation_degrees": 179.999674,
+      "objective": -17.38255,
+      "outside_area_sqm": 0.0,
+      "clearance_m": 17.38255,
+      "fits_within_site_boundary": true,
+      "population_size": 40,
+      "generation_count": 40,
+      "random_seed": 11,
+      "target_location_xy": [],
+      "selected_option_id": "placement_option_01",
+      "saved_option_count": 5,
+      "saved_options": [
+        {
+          "option_id": "placement_option_01",
+          "label": "Placement option 1",
+          "status": "selected",
+          "centroid_xy": [
+            55.296398,
+            28.902139
+          ],
+          "rotation_degrees": 179.999674,
+          "objective": -17.38255,
+          "outside_area_sqm": 0.0,
+          "clearance_m": 17.38255,
+          "fits_within_site_boundary": true,
+          "boundary": [
+            [
+              34.63646,
+              39.841368,
+              0.0
+            ],
+            [
+              52.63646,
+              39.841266,
+              0.0
+            ],
+            [
+              57.95646,
+              39.841236,
+              0.0
+            ],
+            [
+              75.95646,
+              39.841133,
+              0.0
+            ],
+            [
+              75.956358,
+              21.841133,
+              0.0
+            ],
+            [
+              75.956333,
+              17.501133,
+              0.0
+            ],
+            [
+              57.956333,
+              17.501236,
+              0.0
+            ],
+            [
+              57.956358,
+              21.841236,
+              0.0
+            ],
+            [
+              52.636358,
+              21.841266,
+              0.0
+            ],
+            [
+              52.636333,
+              17.501266,
+              0.0
+            ],
+            [
+              34.636333,
+              17.501368,
+              0.0
+            ],
+            [
+              34.636358,
+              21.841368,
+              0.0
+            ],
+            [
+              34.63646,
+              39.841368,
+              0.0
+            ]
+          ],
+          "is_selected": true
+        },
+        {
+          "option_id": "placement_option_02",
+          "label": "Placement option 2",
+          "status": "candidate",
+          "centroid_xy": [
+            55.296398,
+            28.902139
+          ],
+          "rotation_degrees": 179.998998,
+          "objective": -17.382318,
+          "outside_area_sqm": 0.0,
+          "clearance_m": 17.382318,
+          "fits_within_site_boundary": true,
+          "boundary": [
+            [
+              34.636589,
+              39.841612,
+              0.0
+            ],
+            [
+              52.636589,
+              39.841297,
+              0.0
+            ],
+            [
+              57.956589,
+              39.841204,
+              0.0
+            ],
+            [
+              75.956589,
+              39.84089,
+              0.0
+            ],
+            [
+              75.956275,
+              21.84089,
+              0.0
+            ],
+            [
+              75.956199,
+              17.50089,
+              0.0
+            ],
+            [
+              57.956199,
+              17.501204,
+              0.0
+            ],
+            [
+              57.956275,
+              21.841204,
+              0.0
+            ],
+            [
+              52.636275,
+              21.841297,
+              0.0
+            ],
+            [
+              52.636199,
+              17.501297,
+              0.0
+            ],
+            [
+              34.636199,
+              17.501612,
+              0.0
+            ],
+            [
+              34.636275,
+              21.841612,
+              0.0
+            ],
+            [
+              34.636589,
+              39.841612,
+              0.0
+            ]
+          ],
+          "is_selected": false
+        },
+        {
+          "option_id": "placement_option_03",
+          "label": "Placement option 3",
+          "status": "candidate",
+          "centroid_xy": [
+            55.296352,
+            28.90241
+          ],
+          "rotation_degrees": 179.999761,
+          "objective": -17.382305,
+          "outside_area_sqm": 0.0,
+          "clearance_m": 17.382305,
+          "fits_within_site_boundary": true,
+          "boundary": [
+            [
+              34.636397,
+              39.841608,
+              0.0
+            ],
+            [
+              52.636397,
+              39.841533,
+              0.0
+            ],
+            [
+              57.956397,
+              39.841511,
+              0.0
+            ],
+            [
+              75.956397,
+              39.841436,
+              0.0
+            ],
+            [
+              75.956322,
+              21.841436,
+              0.0
+            ],
+            [
+              75.956304,
+              17.501436,
+              0.0
+            ],
+            [
+              57.956304,
+              17.501511,
+              0.0
+            ],
+            [
+              57.956322,
+              21.841511,
+              0.0
+            ],
+            [
+              52.636322,
+              21.841533,
+              0.0
+            ],
+            [
+              52.636304,
+              17.501533,
+              0.0
+            ],
+            [
+              34.636304,
+              17.501608,
+              0.0
+            ],
+            [
+              34.636322,
+              21.841608,
+              0.0
+            ],
+            [
+              34.636397,
+              39.841608,
+              0.0
+            ]
+          ],
+          "is_selected": false
+        },
+        {
+          "option_id": "placement_option_04",
+          "label": "Placement option 4",
+          "status": "candidate",
+          "centroid_xy": [
+            55.292665,
+            28.902122
+          ],
+          "rotation_degrees": 179.999457,
+          "objective": -17.382164,
+          "outside_area_sqm": 0.0,
+          "clearance_m": 17.382164,
+          "fits_within_site_boundary": true,
+          "boundary": [
+            [
+              34.632769,
+              39.84143,
+              0.0
+            ],
+            [
+              52.632769,
+              39.841259,
+              0.0
+            ],
+            [
+              57.952769,
+              39.841209,
+              0.0
+            ],
+            [
+              75.952769,
+              39.841038,
+              0.0
+            ],
+            [
+              75.952598,
+              21.841038,
+              0.0
+            ],
+            [
+              75.952557,
+              17.501038,
+              0.0
+            ],
+            [
+              57.952557,
+              17.501209,
+              0.0
+            ],
+            [
+              57.952598,
+              21.841209,
+              0.0
+            ],
+            [
+              52.632598,
+              21.841259,
+              0.0
+            ],
+            [
+              52.632557,
+              17.501259,
+              0.0
+            ],
+            [
+              34.632557,
+              17.50143,
+              0.0
+            ],
+            [
+              34.632598,
+              21.84143,
+              0.0
+            ],
+            [
+              34.632769,
+              39.84143,
+              0.0
+            ]
+          ],
+          "is_selected": false
+        },
+        {
+          "option_id": "placement_option_05",
+          "label": "Placement option 5",
+          "status": "candidate",
+          "centroid_xy": [
+            55.296398,
+            28.902139
+          ],
+          "rotation_degrees": 179.998088,
+          "objective": -17.382007,
+          "outside_area_sqm": 0.0,
+          "clearance_m": 17.382007,
+          "fits_within_site_boundary": true,
+          "boundary": [
+            [
+              34.636763,
+              39.84194,
+              0.0
+            ],
+            [
+              52.636763,
+              39.84134,
+              0.0
+            ],
+            [
+              57.956763,
+              39.841162,
+              0.0
+            ],
+            [
+              75.956763,
+              39.840562,
+              0.0
+            ],
+            [
+              75.956163,
+              21.840562,
+              0.0
+            ],
+            [
+              75.956018,
+              17.500562,
+              0.0
+            ],
+            [
+              57.956018,
+              17.501162,
+              0.0
+            ],
+            [
+              57.956163,
+              21.841162,
+              0.0
+            ],
+            [
+              52.636163,
+              21.84134,
+              0.0
+            ],
+            [
+              52.636018,
+              17.50134,
+              0.0
+            ],
+            [
+              34.636018,
+              17.50194,
+              0.0
+            ],
+            [
+              34.636163,
+              21.84194,
+              0.0
+            ],
+            [
+              34.636763,
+              39.84194,
+              0.0
+            ]
+          ],
+          "is_selected": false
+        }
+      ]
+    },
+    "option_catalog": {
+      "geometry_id": "generate_building_boundary_421b2c273a4b",
+      "shape_type": "U",
+      "selected_option_id": "placement_option_01",
+      "options": [
+        {
+          "option_id": "placement_option_01",
+          "label": "Placement option 1",
+          "status": "selected",
+          "centroid_xy": [
+            55.296398,
+            28.902139
+          ],
+          "rotation_degrees": 179.999674,
+          "objective": -17.38255,
+          "outside_area_sqm": 0.0,
+          "clearance_m": 17.38255,
+          "fits_within_site_boundary": true,
+          "boundary": [
+            [
+              34.63646,
+              39.841368,
+              0.0
+            ],
+            [
+              52.63646,
+              39.841266,
+              0.0
+            ],
+            [
+              57.95646,
+              39.841236,
+              0.0
+            ],
+            [
+              75.95646,
+              39.841133,
+              0.0
+            ],
+            [
+              75.956358,
+              21.841133,
+              0.0
+            ],
+            [
+              75.956333,
+              17.501133,
+              0.0
+            ],
+            [
+              57.956333,
+              17.501236,
+              0.0
+            ],
+            [
+              57.956358,
+              21.841236,
+              0.0
+            ],
+            [
+              52.636358,
+              21.841266,
+              0.0
+            ],
+            [
+              52.636333,
+              17.501266,
+              0.0
+            ],
+            [
+              34.636333,
+              17.501368,
+              0.0
+            ],
+            [
+              34.636358,
+              21.841368,
+              0.0
+            ],
+            [
+              34.63646,
+              39.841368,
+              0.0
+            ]
+          ],
+          "is_selected": true
+        },
+        {
+          "option_id": "placement_option_02",
+          "label": "Placement option 2",
+          "status": "candidate",
+          "centroid_xy": [
+            55.296398,
+            28.902139
+          ],
+          "rotation_degrees": 179.998998,
+          "objective": -17.382318,
+          "outside_area_sqm": 0.0,
+          "clearance_m": 17.382318,
+          "fits_within_site_boundary": true,
+          "boundary": [
+            [
+              34.636589,
+              39.841612,
+              0.0
+            ],
+            [
+              52.636589,
+              39.841297,
+              0.0
+            ],
+            [
+              57.956589,
+              39.841204,
+              0.0
+            ],
+            [
+              75.956589,
+              39.84089,
+              0.0
+            ],
+            [
+              75.956275,
+              21.84089,
+              0.0
+            ],
+            [
+              75.956199,
+              17.50089,
+              0.0
+            ],
+            [
+              57.956199,
+              17.501204,
+              0.0
+            ],
+            [
+              57.956275,
+              21.841204,
+              0.0
+            ],
+            [
+              52.636275,
+              21.841297,
+              0.0
+            ],
+            [
+              52.636199,
+              17.501297,
+              0.0
+            ],
+            [
+              34.636199,
+              17.501612,
+              0.0
+            ],
+            [
+              34.636275,
+              21.841612,
+              0.0
+            ],
+            [
+              34.636589,
+              39.841612,
+              0.0
+            ]
+          ],
+          "is_selected": false
+        },
+        {
+          "option_id": "placement_option_03",
+          "label": "Placement option 3",
+          "status": "candidate",
+          "centroid_xy": [
+            55.296352,
+            28.90241
+          ],
+          "rotation_degrees": 179.999761,
+          "objective": -17.382305,
+          "outside_area_sqm": 0.0,
+          "clearance_m": 17.382305,
+          "fits_within_site_boundary": true,
+          "boundary": [
+            [
+              34.636397,
+              39.841608,
+              0.0
+            ],
+            [
+              52.636397,
+              39.841533,
+              0.0
+            ],
+            [
+              57.956397,
+              39.841511,
+              0.0
+            ],
+            [
+              75.956397,
+              39.841436,
+              0.0
+            ],
+            [
+              75.956322,
+              21.841436,
+              0.0
+            ],
+            [
+              75.956304,
+              17.501436,
+              0.0
+            ],
+            [
+              57.956304,
+              17.501511,
+              0.0
+            ],
+            [
+              57.956322,
+              21.841511,
+              0.0
+            ],
+            [
+              52.636322,
+              21.841533,
+              0.0
+            ],
+            [
+              52.636304,
+              17.501533,
+              0.0
+            ],
+            [
+              34.636304,
+              17.501608,
+              0.0
+            ],
+            [
+              34.636322,
+              21.841608,
+              0.0
+            ],
+            [
+              34.636397,
+              39.841608,
+              0.0
+            ]
+          ],
+          "is_selected": false
+        },
+        {
+          "option_id": "placement_option_04",
+          "label": "Placement option 4",
+          "status": "candidate",
+          "centroid_xy": [
+            55.292665,
+            28.902122
+          ],
+          "rotation_degrees": 179.999457,
+          "objective": -17.382164,
+          "outside_area_sqm": 0.0,
+          "clearance_m": 17.382164,
+          "fits_within_site_boundary": true,
+          "boundary": [
+            [
+              34.632769,
+              39.84143,
+              0.0
+            ],
+            [
+              52.632769,
+              39.841259,
+              0.0
+            ],
+            [
+              57.952769,
+              39.841209,
+              0.0
+            ],
+            [
+              75.952769,
+              39.841038,
+              0.0
+            ],
+            [
+              75.952598,
+              21.841038,
+              0.0
+            ],
+            [
+              75.952557,
+              17.501038,
+              0.0
+            ],
+            [
+              57.952557,
+              17.501209,
+              0.0
+            ],
+            [
+              57.952598,
+              21.841209,
+              0.0
+            ],
+            [
+              52.632598,
+              21.841259,
+              0.0
+            ],
+            [
+              52.632557,
+              17.501259,
+              0.0
+            ],
+            [
+              34.632557,
+              17.50143,
+              0.0
+            ],
+            [
+              34.632598,
+              21.84143,
+              0.0
+            ],
+            [
+              34.632769,
+              39.84143,
+              0.0
+            ]
+          ],
+          "is_selected": false
+        },
+        {
+          "option_id": "placement_option_05",
+          "label": "Placement option 5",
+          "status": "candidate",
+          "centroid_xy": [
+            55.296398,
+            28.902139
+          ],
+          "rotation_degrees": 179.998088,
+          "objective": -17.382007,
+          "outside_area_sqm": 0.0,
+          "clearance_m": 17.382007,
+          "fits_within_site_boundary": true,
+          "boundary": [
+            [
+              34.636763,
+              39.84194,
+              0.0
+            ],
+            [
+              52.636763,
+              39.84134,
+              0.0
+            ],
+            [
+              57.956763,
+              39.841162,
+              0.0
+            ],
+            [
+              75.956763,
+              39.840562,
+              0.0
+            ],
+            [
+              75.956163,
+              21.840562,
+              0.0
+            ],
+            [
+              75.956018,
+              17.500562,
+              0.0
+            ],
+            [
+              57.956018,
+              17.501162,
+              0.0
+            ],
+            [
+              57.956163,
+              21.841162,
+              0.0
+            ],
+            [
+              52.636163,
+              21.84134,
+              0.0
+            ],
+            [
+              52.636018,
+              17.50134,
+              0.0
+            ],
+            [
+              34.636018,
+              17.50194,
+              0.0
+            ],
+            [
+              34.636163,
+              21.84194,
+              0.0
+            ],
+            [
+              34.636763,
+              39.84194,
+              0.0
+            ]
+          ],
+          "is_selected": false
+        }
+      ]
+    },
+    "object_hierarchy": {
+      "node_id": "generate_building_boundary_421b2c273a4b",
+      "node_type": "building",
+      "label": "U building",
+      "children": [
+        {
+          "node_id": "generate_building_boundary_421b2c273a4b:options",
+          "node_type": "option_collection",
+          "label": "Saved options",
+          "children": [
+            {
+              "node_id": "generate_building_boundary_421b2c273a4b:option:placement_option_01",
+              "node_type": "placement_option",
+              "label": "Placement option 1",
+              "status": "selected",
+              "ref": {
+                "kind": "placement_option",
+                "option_id": "placement_option_01"
+              }
+            },
+            {
+              "node_id": "generate_building_boundary_421b2c273a4b:option:placement_option_02",
+              "node_type": "placement_option",
+              "label": "Placement option 2",
+              "status": "candidate",
+              "ref": {
+                "kind": "placement_option",
+                "option_id": "placement_option_02"
+              }
+            },
+            {
+              "node_id": "generate_building_boundary_421b2c273a4b:option:placement_option_03",
+              "node_type": "placement_option",
+              "label": "Placement option 3",
+              "status": "candidate",
+              "ref": {
+                "kind": "placement_option",
+                "option_id": "placement_option_03"
+              }
+            },
+            {
+              "node_id": "generate_building_boundary_421b2c273a4b:option:placement_option_04",
+              "node_type": "placement_option",
+              "label": "Placement option 4",
+              "status": "candidate",
+              "ref": {
+                "kind": "placement_option",
+                "option_id": "placement_option_04"
+              }
+            },
+            {
+              "node_id": "generate_building_boundary_421b2c273a4b:option:placement_option_05",
+              "node_type": "placement_option",
+              "label": "Placement option 5",
+              "status": "candidate",
+              "ref": {
+                "kind": "placement_option",
+                "option_id": "placement_option_05"
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "generate_building_boundary_421b2c273a4b:wings",
+          "node_type": "wing_collection",
+          "label": "Wings",
+          "children": [
+            {
+              "node_id": "generate_building_boundary_421b2c273a4b:wing:0",
+              "node_type": "wing",
+              "label": "Wing 0",
+              "role": "base",
+              "ref": {
+                "kind": "wing",
+                "wing_index": 0
+              }
+            },
+            {
+              "node_id": "generate_building_boundary_421b2c273a4b:wing:1",
+              "node_type": "wing",
+              "label": "Wing 1",
+              "role": "left_wing",
+              "ref": {
+                "kind": "wing",
+                "wing_index": 1
+              }
+            },
+            {
+              "node_id": "generate_building_boundary_421b2c273a4b:wing:2",
+              "node_type": "wing",
+              "label": "Wing 2",
+              "role": "right_wing",
+              "ref": {
+                "kind": "wing",
+                "wing_index": 2
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "generate_building_boundary_421b2c273a4b:centerline_graph",
+          "node_type": "graph",
+          "label": "Centerline graph",
+          "children": [
+            {
+              "node_id": "generate_building_boundary_421b2c273a4b:graph:nodes",
+              "node_type": "graph_node_collection",
+              "label": "Nodes",
+              "children": [
+                {
+                  "node_id": "generate_building_boundary_421b2c273a4b:graph:node:0",
+                  "node_type": "graph_node",
+                  "label": "Node 0",
+                  "degree": 2,
+                  "ref": {
+                    "kind": "graph_node",
+                    "node_index": 0
+                  }
+                },
+                {
+                  "node_id": "generate_building_boundary_421b2c273a4b:graph:node:1",
+                  "node_type": "graph_node",
+                  "label": "Node 1",
+                  "degree": 2,
+                  "ref": {
+                    "kind": "graph_node",
+                    "node_index": 1
+                  }
+                },
+                {
+                  "node_id": "generate_building_boundary_421b2c273a4b:graph:node:2",
+                  "node_type": "graph_node",
+                  "label": "Node 2",
+                  "degree": 1,
+                  "ref": {
+                    "kind": "graph_node",
+                    "node_index": 2
+                  }
+                },
+                {
+                  "node_id": "generate_building_boundary_421b2c273a4b:graph:node:3",
+                  "node_type": "graph_node",
+                  "label": "Node 3",
+                  "degree": 1,
+                  "ref": {
+                    "kind": "graph_node",
+                    "node_index": 3
+                  }
+                }
+              ]
+            },
+            {
+              "node_id": "generate_building_boundary_421b2c273a4b:graph:edges",
+              "node_type": "graph_edge_collection",
+              "label": "Edges",
+              "children": [
+                {
+                  "node_id": "generate_building_boundary_421b2c273a4b:graph:edge:0",
+                  "node_type": "graph_edge",
+                  "label": "Edge 0",
+                  "wing_index": 0,
+                  "ref": {
+                    "kind": "graph_edge",
+                    "edge_index": 0,
+                    "wing_index": 0
+                  }
+                },
+                {
+                  "node_id": "generate_building_boundary_421b2c273a4b:graph:edge:1",
+                  "node_type": "graph_edge",
+                  "label": "Edge 1",
+                  "wing_index": 1,
+                  "ref": {
+                    "kind": "graph_edge",
+                    "edge_index": 1,
+                    "wing_index": 1
+                  }
+                },
+                {
+                  "node_id": "generate_building_boundary_421b2c273a4b:graph:edge:2",
+                  "node_type": "graph_edge",
+                  "label": "Edge 2",
+                  "wing_index": 2,
+                  "ref": {
+                    "kind": "graph_edge",
+                    "edge_index": 2,
+                    "wing_index": 2
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "parameters": {
+      "area": 900.0,
+      "building_type": "U",
+      "building_depth": 18.0,
+      "shape_ratio": 0.62,
+      "location_xy": [
+        0.0,
+        0.0
+      ],
+      "site_boundary_supplied": true,
+      "optimize_placement": true,
+      "placement_clearance": 2.0,
+      "population_size": 40,
+      "generation_count": 40,
+      "random_seed": 11,
+      "saved_option_count": 5,
+      "is_mirrored": false,
+      "mirror_axis": "y",
+      "rotation_degrees": 0.0,
+      "orientation_degrees": 0.0,
+      "max_rotation_angle": 180.0,
+      "max_rotation_step": 4,
+      "rotation_step": 0,
+      "applied_rotation_angle": 179.999674
+    }
+  },
+  "metadata": {
+    "tool_name": "generate_building_boundary",
+    "source": "python"
+  }
+}
